@@ -1,12 +1,12 @@
 # Sundarban Trails - Eco & Adventure Tours Bangladesh
 **CIS 133L Web Development Essentials Lab Project**  
-**Student ID:** 261-16-039  
+**Student ID:** 261-16-022
 
 ---
 
 ### Project Links
 * **Live Deployment:** [Sundarban Trails on GitHub Pages](https://boishakhi123.github.io/261-16-022-boishakhi-weblab/index.html)
-* **Project Demonstration Video:** [Watch 3-Minute Walkthrough Video](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+* **Project Demonstration Video:** [Watch Walkthrough Video](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
 * **Source Code Repository:** [GitHub Repository](https://github.com/iAmFatCar/261-16-039_web_lab_project-3rd-)
 
 ---
