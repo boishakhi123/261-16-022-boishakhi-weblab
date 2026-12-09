@@ -7,7 +7,7 @@
 ### Project Links
 * **Live Deployment:** [Sundarban Trails on GitHub Pages](https://boishakhi123.github.io/261-16-022-boishakhi-weblab/index.html)
 * **Project Demonstration Video:** [Watch Walkthrough https://drive.google.com/file/d/1VC6epVc6_mSQSDRVLTFD8Src_u_rBgEW/view?usp=drivesdk
-* **Source Code Repository:** [GitHub Repository](https://github.com/iAmFatCar/261-16-039_web_lab_project-3rd-)
+* **Source Code Repository:** [ ](https://github.com/iAmFatCar/261-16-039_web_lab_project-3rd-)
 
 ---
 
